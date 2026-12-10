@@ -123,6 +123,21 @@ Everything from the standard version, plus:
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Installer Builder belongs to these GLX program groups:
+
+**Developer tools** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-developer&type=repositories)
+- [GLX Auto-Upload](https://github.com/Dreamdancer100/GLX-Auto-Upload) – uploads new versions to your server, GitHub and SourceForge
+- [GLX FTP Seite](https://github.com/Dreamdancer100/GLX-FTP-Seite) – WordPress plugin that turns your site into a download server
+- [GLX Node-RED Converter](https://github.com/Dreamdancer100/NodeRed-Converter) – converts ioBroker Node-RED nodes to WebSocket nodes
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Proprietary software. © GLX Tools – all rights reserved.
