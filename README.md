@@ -103,6 +103,172 @@ Everything from the standard version, plus:
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+Based on GLX Installer Builder **3.3.5** (08 Dec 2026).
+
+### 🌐 Twelve languages – in the builder and in the setup
+
+| Language | Builder interface | Setup texts | Project template (.glx) | Readme template |
+|---|:---:|:---:|:---:|:---:|
+| 🇩🇪 German | ✅ | ✅ | ✅ | ✅ |
+| 🇦🇹 Austrian German | ✅ | ✅ | ✅ | ✅ |
+| 🇨🇭 Swiss German | ✅ | ✅ | ✅ | ✅ |
+| 🇬🇧 English | ✅ | ✅ | ✅ | ✅ |
+| 🇫🇷 French | ✅ | ✅ | ✅ | ✅ |
+| 🇮🇹 Italian | ✅ | ✅ | ✅ | ✅ |
+| 🇪🇸 Spanish | ✅ | ✅ | ✅ | ✅ |
+| 🇳🇱 Dutch | ✅ | ✅ | ✅ | ✅ |
+| 🇩🇰 Danish | ✅ | ✅ | ✅ | ✅ |
+| 🇸🇪 Swedish | ✅ | ✅ | ✅ | ✅ |
+| 🇵🇱 Polish | ✅ | ✅ | ✅ | ✅ |
+| 🇷🇺 Russian | ✅ | ✅ | ✅ | ✅ |
+
+- **Two language selectors at the top right:** "Program" switches the builder's language, "View" shows the setup in one of its languages – preview only.
+- **Built-in translation catalogue** for all standard texts (Next, Back, Install, Finish, Licence, Destination folder …): free, offline, no account.
+- **DeepL for your own texts** (readme, custom pages, custom labels) with your own free DeepL key. Beforehand you see how many texts, which languages and how many characters. Only empty language slots are filled. The key stays on your computer and is never stored in the project file.
+- **Language selection in the setup:** flag buttons from 2 languages, a drop-down from 4 languages. With a single language the page is skipped.
+
+### 🗂️ The setup pages
+
+| No. | Page | What happens there |
+|---|---|---|
+| 1 | Language | only with 2 or more languages |
+| 2 | Welcome | greeting, product title, free text |
+| 3 | Licence | scrollable licence text, "Next" only after ticking |
+| 4 | Destination | install path, default `C:\Program Files\<Product>` |
+| 5 | Components | selection list with description on hover |
+| 6 | Installation | progress bar in real time or with a fixed duration |
+| 7 | Finish | green tick, optional "Start program" and "Open README" |
+| ➕ | Custom pages | as many as you like, freely designed, with own navigation |
+
+On top come separate, customisable pages for **update**, **downgrade**, **repair** and the **uninstaller** (confirmation, uninstalling, finished). Every sentence of the setup – including error messages, questions and the "program is still running" window – is an element whose text, colour, font and position you can change.
+
+### 🧱 Elements, buttons and checkboxes
+
+<details>
+<summary>6 element types, 7 button functions, 6 checkbox functions</summary>
+
+**Element types** (placed freely with the mouse, multilingual):
+- 📝 Text – font, size, colour, bold/italic, placeholders allowed
+- 🖼️ Image – size, shape (square, round, rounded), transparency
+- 🔘 Button – colour, mouse-over, radius, function
+- 🗒️ Text box – text with background and scroll bar
+- ☑️ Checkbox – with a function
+- ✨ Icon – recolourable and freely scalable
+
+**Button functions:** Next · Back · Go to page · Install · Start program · Uninstall · Open file/folder/link
+
+**Checkbox functions:** Accept licence · Desktop shortcut · Start menu folder · Start menu shortcut (direct) · Start with Windows (autostart) · Feedback (opens your website after uninstalling)
+
+**Placeholders** in every text field: `{produkt}` `{produktVoll}` `{version}` `{datum}` `{jahr}` `{firma}` `{herausgeber}` `{email}` `{website}` `{feedbackurl}` `{ziel}` – in the progress line also `{prozent}` `{menge}` `{restzeit}` `{anzahl}`.
+
+</details>
+
+### 🎨 Design
+
+- Accent colour for main buttons and a second accent colour for Back/Cancel, each with its own mouse-over colour
+- Background image, logo with frame and soft edge, window buttons, progress bar, language buttons
+- Banners per page – docked to an edge, full width or placed freely, copyable
+- Splash window right after the admin prompt, separate subtitle for setup and uninstaller
+- Readme editor per language with formatting; at the end of the installation the text opens in a window
+- Pop-ups and questions take frame, corners and background from the setup window automatically
+- Live preview of every page while you work
+
+### 🖥️ The builder itself
+
+- **12 themes:** GLX Neon · Dark · Light · Black · Ocean · Forest · Sunset · Ruby · Sand · Lavender · Silbermuschel · High contrast
+- **Sections:** Project · Pages · Languages · Tools · Design · Uninstaller · Folders & files · Build · Placeholders
+- **Three menu zones** (left, centre, bottom); blocks can be dragged by their ⠿ handle into another menu, the layout is saved
+- **Wizard:** walk through an existing project step by step or create a new one
+- **Recent projects:** the last 30 with date and time
+- **Auto-save** every few minutes, Ctrl+S saves at once, Ctrl+B builds
+- **Everything in the project:** used images and icons are also stored inside the `.glx`; missing files are written back to the root folder without overwriting anything
+- **35 sounds** for "build finished" and "build failed", e.g. triad, crystal, bell, marimba, harp, fanfare, gong, xylophone – or no sound
+- **ⓘ tips** on many labels and a built-in help in all 12 languages
+
+### 🔨 Building
+
+- **Single-file setup** using the Edge engine (WebView2) that is already part of Windows – according to the builder about 1 MB instead of 206 MB with Electron
+- **Checklist** before building (e.g. whether program EXE and readme are in the root)
+- **"What the build produces":** program files, setup interface, size of the Setup.exe, space needed in the destination – calculated in advance
+- **Build window** with progress based on real build steps, minimise (build keeps running) and cancel including all sub-processes
+- **File associations** with your own icon; the uninstaller removes only its own entries
+- **Folder in "Documents"** for templates for your users; existing files are never overwritten on updates
+- **Remove old installations:** silently clean up former program names, settings and data stay
+- **Optional:** add the destination folder as a Defender exclusion (off by default, with a clear warning)
+
+### 🔏 Code signing
+
+Set it up once in the settings, then just tick "Sign setup" in the project. Your program EXE(s) and the uninstaller are signed first, the setup itself last – afterwards the builder checks the signature the way Windows does.
+
+| Provider / method |
+|---|
+| Certum SimplySign |
+| Sectigo |
+| SSL.com eSigner |
+| DigiCert KeyLocker |
+| GlobalSign |
+| Azure Artifact Signing |
+| USB token / Windows certificate store |
+| PFX file |
+| Other provider (own name, timestamp server, extra signtool options) |
+
+Passwords are never stored and never appear in the build log. Every timestamp server is tried three times, then a fallback server takes over. You install `signtool` and your provider's software yourself.
+
+### 🧑‍💻 Developer licence only
+
+- **Update mode** with your own update ID: the setup asks the server for a newer version and shows the text from `Was-ist-neu.txt` (limited to 1200 characters)
+- **Repair mode** via "Modify" in Apps & Features
+- **Downgrade:** an older setup installs over the newer version, projects and activation stay
+- **New root folder detected:** if a newer folder `<Program> <Date> Root <Version>` sits next to the project, the builder offers to switch and creates the matching folder `<Program> <Date> Ausgabe <Version>`
+
+### 🎁 Add-ons
+
+| Add-on | Contents |
+|---|---|
+| ✨ Icon library 2.0.0 | 476 vector icons in 11 categories, recolourable, embedded in the project |
+| 🏳️ Flag library 1.0.0 | 249 country flags from seven continents, with search |
+| 💫 Effects 1.0.0 | Glow, pulse, scanner, running light – per button and on the window border, with strength, speed and colour |
+
+<details>
+<summary>The 11 icon categories</summary>
+
+| Category | Icons |
+|---|---:|
+| Signs & notices | 45 |
+| Arrows & directions | 42 |
+| Files & folders | 51 |
+| Technology & system | 59 |
+| Network & internet | 46 |
+| People & contact | 56 |
+| Media & images | 41 |
+| Time & calendar | 31 |
+| Security | 28 |
+| Interface & controls | 44 |
+| Miscellaneous | 33 |
+
+</details>
+
+### ☁️ Project cloud
+
+Back up everything in your project folder to glx-tools.de, encrypted – on every save and when closing, only changes are transferred. Password with at least 8 characters; password and licence token encrypt together, the server only holds unreadable blocks without file names. "Restore from the cloud" brings everything back into a folder of your choice.
+
+### 🔗 Working together with GLX Auto-Upload and GLX FTP-Seite
+
+This is how the three developer tools form a release chain:
+
+1. **GLX Installer Builder** builds the setup and (developer licence) creates the folder `<Program> <Date> Ausgabe <Version>`.
+2. **[GLX Auto-Upload](https://github.com/Dreamdancer100/GLX-Auto-Upload)** watches output folders ("name contains Ausgabe"), waits until the setup is completely written and uploads it together with `version.json`, `Was-ist-neu.txt`, `Whats-new.txt` and the PAD file.
+3. **[GLX FTP-Seite](https://github.com/Dreamdancer100/GLX-FTP-Seite)** receives the files through its upload interface, reads the version from the first line of `Was-ist-neu.txt`, computes the SHA-256 checksum and reports the version to GLX-Lizenz.
+4. The finished setup with an update ID asks glx-tools.de for the latest version and offers your customers the update including the "what's new" text.
+
+The builder's add-ons are also downloaded from the GLX FTP-Seite download area.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - 🪟 Windows 10 or Windows 11 (64-bit)
